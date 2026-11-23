@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
+import './App.css'
 
 const BACKEND_URL = 'http://localhost:8000'
 
-export default function Welcome() {
-  const [status, setStatus] = useState('loading...')
+function App() {
+  const [status, setStatus] = useState<string>('loading...')
 
   useEffect(() => {
     fetch(`${BACKEND_URL}/health`)
@@ -15,8 +16,6 @@ export default function Welcome() {
   return (
     <section id="center">
       <h1>RoleReader</h1>
-      <button>Login</button>
-      <button>Register</button>
       <p>
         Backend health check: <code>{status}</code>
       </p>
@@ -24,3 +23,4 @@ export default function Welcome() {
   )
 }
 
+export default App
