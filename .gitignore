@@ -1,0 +1,16 @@
+.DS_Store
+
+# backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# stray root venv (not just backend/venv)
+venv/
+
+# Claude Code local session/config, not meant to be shared
+.claude/
