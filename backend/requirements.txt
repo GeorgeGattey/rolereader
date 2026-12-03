@@ -1,4 +1,20 @@
+# framework
 fastapi
+
+# server
 uvicorn[standard]
+
+# env access
 pydantic-settings
+
+# JWT verification against Supabase's JWKS endpoint
 pyjwt[crypto]
+
+# Define tables as python classes instead of raw SQL
+sqlalchemy
+
+# Driver used by sqlalchemy, connects python to postgres
+psycopg[binary]
+
+# migration tool, tracks schema changes
+alembic
